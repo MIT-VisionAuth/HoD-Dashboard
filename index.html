@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VisionAuth HOD Dashboard</title>
+  <link rel="icon" href="./assets/icons/logo.svg" type="image/svg+xml">
+  <script src="./js/theme-init.js"></script>
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/themes.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <link rel="stylesheet" href="./css/attendance.css">
+  <link rel="stylesheet" href="./css/profile.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <link rel="stylesheet" href="./css/hod.css">
+  <link rel="stylesheet" href="./css/hod-responsive.css">
+</head>
+<body>
+  <a class="skip" id="skip" href="#main">Skip to content</a>
+  <div class="shell" id="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <a class="brand" href="#/overview"><img src="./assets/icons/logo.svg" alt="" width="32" height="32"><span class="label"><strong>VisionAuth</strong><small>HOD Dashboard</small></span></a>
+      <nav aria-label="Main"><ul id="nav"></ul></nav>
+      <div class="side-foot">
+        <a href="#/help" data-nav="help" data-tooltip="Help &amp; Support"><i data-lucide="life-buoy" aria-hidden="true"></i><span class="label">Help &amp; Support</span></a>
+        <a href="#/settings" data-nav="settings" data-tooltip="Settings"><i data-lucide="settings" aria-hidden="true"></i><span class="label">Settings</span></a>
+        <button type="button" data-logout-shell data-tooltip="Logout"><i data-lucide="log-out" aria-hidden="true"></i><span class="label">Logout</span></button>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <div class="content" id="content">
+      <header class="topbar">
+        <button class="icon-btn" id="menu-btn" aria-label="Toggle sidebar" aria-controls="sidebar"><i data-lucide="menu" aria-hidden="true"></i></button>
+        <div class="crumbs"><span class="crumb-root">HOD Dashboard / <span id="crumb-dept"></span> /</span> <strong id="crumb"></strong></div>
+        <span class="demo-flag" id="demo-flag" hidden>Demo<span class="long"> Mode</span></span>
+        <div class="top-actions">
+          <label class="year-pick"><span class="sr-only">Academic year</span><select id="year"></select></label>
+          <div class="menu-wrap"><button class="icon-btn" id="bell" aria-label="Notifications" aria-expanded="false"><i data-lucide="bell" aria-hidden="true"></i><span class="count" id="unread" hidden></span></button><div class="popover bell-pop" id="bell-pop" hidden></div></div>
+          <button class="icon-btn" id="theme-btn"></button>
+          <div class="menu-wrap">
+            <button class="who-btn" id="avatar-btn" aria-label="Account menu" aria-expanded="false"><span class="avatar" id="av">·</span><span class="who"><strong id="who"></strong><small id="who-role"></small></span></button>
+            <div class="popover user-pop" id="user-pop" hidden>
+              <button type="button" id="view-profile"><i data-lucide="user-round" aria-hidden="true"></i>View Profile</button>
+              <a href="#/settings"><i data-lucide="settings" aria-hidden="true"></i>Settings</a>
+              <a href="#/help"><i data-lucide="life-buoy" aria-hidden="true"></i>Help &amp; Support</a>
+              <button type="button" data-logout-shell><i data-lucide="log-out" aria-hidden="true"></i>Logout</button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span><strong>VisionAuth</strong> · <span id="institution"></span></span><span id="version"></span></footer>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="./config.js"></script>
+  <script src="./assets/vendor/lucide.min.js"></script>
+  <script src="./assets/vendor/chart.umd.min.js"></script>
+  <script type="module" src="./js/hod-app.js"></script>
+</body>
+</html>
